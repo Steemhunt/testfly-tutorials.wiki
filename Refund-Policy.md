@@ -12,6 +12,6 @@ Please note that you can only request a refund after meeting the following condi
 2. All pending testers who have joined the Test but did not submit their proof yet must be moderated. It may take up to 24 hours after pausing your Test for the pending testers to complete the Test.
 3. You did not violate any of our terms.
 
-Once your Test has met the criteria above, you can request a refund via the email - admin@hunt.town. You MUST send the email from the Testfly account that your Test is registered. The refund may take up to 5 working days and will be processed via the same method of payment.
+Once your Test has met the criteria above, you can request a refund via the email - admin@testfly.app. You MUST send the email from the Testfly account that your Test is registered. The refund may take up to 5 working days and will be processed via the same method of payment.
 
 
