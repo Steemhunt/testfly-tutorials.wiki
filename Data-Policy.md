@@ -122,7 +122,7 @@ We do not knowingly collect personally identifiable information from anyone unde
 
 You can view and change your personal information by visiting the Testfly website and further your account.
 
-You can also send us an email to: admin@hunt.town to request access, rectify or delete any information that you provided us with. We cannot delete your information except by deleting your account. We cannot comply with your request for change of information if we believe that such a change would result in violation of any law or legal requirement, or if the information becomes incorrect due to such changes.
+You can also send us an email to: admin@testfly.app to request access, rectify or delete any information that you provided us with. We cannot delete your information except by deleting your account. We cannot comply with your request for change of information if we believe that such a change would result in violation of any law or legal requirement, or if the information becomes incorrect due to such changes.
 
 If you delete your content on our website, their copies may remain accessible for viewing in the cache or on archived pages. The procedure for proper access and use of information posted on the Testfly website, including user materials, is governed by our Terms.
 
@@ -138,7 +138,7 @@ You are advised to review this Data Policy periodically for any changes. Changes
 
 ## Contact Us
 
-If you have any questions about this Data Policy, please email admin@hunt.town.
+If you have any questions about this Data Policy, please email admin@testfly.app.
 
 [Go to homepage](https://testfly.app/)
 
