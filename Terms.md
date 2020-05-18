@@ -116,7 +116,7 @@ We provide unmonitored access to third party content, including User feedback an
 
 The Website may contain links to other third party websites. We do not control the websites to which we link from the Website. We do not endorse the content, products, services, practices, policies or performance of the websites we link to from the Website. Use of third party content, links to third party content and/or websites is at your risk.
 
-In order to delete or hide any information or content, contact admin@hunt.town. If a request is made to delete or hide information, information may be retained for a period of time to fulfil record keeping, regulatory, compliance, statistical, law enforcement and other obligations.
+In order to delete or hide any information or content, contact admin@testfly.app. If a request is made to delete or hide information, information may be retained for a period of time to fulfil record keeping, regulatory, compliance, statistical, law enforcement and other obligations.
 
 The copyright of content that has been submitted by a Tester for the Test submission is held by the person who created the original content. The Owner should contact the content owner directly in order to utilise the content for marketing purpose. We are not liable for any infringement of copyright between Testers and Owners whatsoever.
 
@@ -268,9 +268,9 @@ Testfly reserves the right to modify or discontinue, temporarily or permanently,
 
 ## Questions & Contact Information
 
-Questions or comments about Testfly may be directed to admin@hunt.town.
+Questions or comments about Testfly may be directed to admin@testfly.app.
 
-If you wish to report abuses or copyright infringement use admin@hunt.town.
+If you wish to report abuses or copyright infringement use admin@testfly.app.
 
 [Go to homepage](https://testfly.app/)
 
